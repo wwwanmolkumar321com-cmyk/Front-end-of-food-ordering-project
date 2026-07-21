@@ -1,0 +1,183 @@
+html{
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background: rgb(233, 233, 143);
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
+}
+.brandName{
+    font-family: Georgia, serif;
+    text-shadow: 2px 2px 5px rgba(240, 217, 7, 0.958);
+    letter-spacing: 2px;
+    background:linear-gradient(red,rgb(245, 110, 7), rgb(187, 46, 55));
+    color:  rgba(rgb(16, 16, 16), 0, 0, 10);
+    margin-top: 0;
+    height: 10vh;
+    width: 100%;
+    font-style:initial;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight:700;
+    font-size: 6vh;
+    border-radius: 10vh;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    animation: moveBrand 0.8s ease-out 1;
+    transform-origin: center;
+    }
+
+    @keyframes moveBrand{
+        from{
+            transform: scale(0);
+            opacity: 0;
+        }70%{
+            transform: scale(1.1);
+        }100%{
+            transform: scale(1);
+            opacity: 1;
+        }
+    }
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 20px;/**/
+    width: 100%;
+}    
+.menu{
+    display: flex;
+    background-color: #fff;
+    border-radius: 25%;
+    text-align: initial;
+    width: 8vh;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+#search{
+    width:60%;
+    max-width: 800px;/**/
+    height:5vh;
+    padding-left:10px;
+    border-radius: 30rem;
+    border: 1px solid rgb(229, 215, 215);
+    text-indent: 20px;
+    cursor: pointer;
+    
+}
+#search input{
+    margin-left: 20px;
+}
+.profile{
+    display: flex;
+    margin: auto;
+    justify-content: end;
+}
+/* Discount showing section after search bar*/
+
+.discountBanner{
+    width: 100%;
+    height: 8vh;
+    background-color:tomato;
+    font-size: 6vh;
+    font-style: italic;
+    
+    
+}
+.upto{
+
+    animation: moveRight 7s linear infinite;
+}
+
+@keyframes moveRight {
+    from{
+        transform: translateX(100%);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+.offerBanner{
+    color: #fff;
+    text-decoration: none;
+    
+}
+.offerBanner:hover{
+    color: blue;
+}
+.offerBanner:active{
+    color:green
+}
+
+.productRow1{
+    
+    display: flex;
+    margin-left: 0;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    
+}
+.s1{
+    
+    border-radius: 20px;
+    height: 25vw;
+    width: 25vw;
+    border: 3px solid black;
+    object-fit: cover;
+    max-width:300px ;
+    transition: transform 0.4s ease;
+}
+.s1:hover{
+   transform: scale(0.80);
+}
+
+.pricerow1_1{
+    border-radius: 20px;
+    height: 10vw;
+    width: 25vw;
+    border: 3px solid black;
+    object-fit: cover;
+    max-width:300px ;
+    margin-left: 20vw;
+}
+.pricerow1_2{
+    border-radius: 20px;
+    height: 10vw;
+    width: 25vw;
+    border: 3px solid black;
+    object-fit: cover;
+    max-width:300px ;
+    margin-left: 40vw;
+
+
+}
+.pricerow1_3{
+    border-radius: 20px;
+    height: 10vw;
+    width: 25vw;
+    border: 3px solid black;
+    object-fit: cover;
+    max-width:300px ;
+    margin-left: 60vw;
+
+
+}
+
+.cutPrice{
+    text-decoration: line-through;
+}
+/* input:hover{
+    
+    cursor: pointer;
+
+} */
